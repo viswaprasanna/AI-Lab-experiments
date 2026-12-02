@@ -1,0 +1,6 @@
+Prompt_ID,Task,Weak_Prompt,Improved_Prompt
+P101,Explain photosynthesis,Explain,Explain photosynthesis.,"Act as a science teacher for a college student. Explain photosynthesis in under 100 words, using five bullet points and one example."
+P102,Write a formal email,Email,Write an email.,You are a communication manager. Draft a formal email to a college professor requesting an assignment extension in under 120 words with a subject line.
+P103,Python debugging,Debugging,Fix my code.,"Act as a Python tutor. Review this student's Python code, identify the error, and explain the corrected code in three bullet points with an example."
+P104,Summarize a report,Summarization,Summarize this.,"You are a report analyst. Summarize the project report in five bullet points, under 100 words, and include the key findings in a table."
+P105,Compare algorithms,Comparison,Compare these.,Act as an algorithms tutor. Compare two sorting algorithms and present the result in a table with one example.
