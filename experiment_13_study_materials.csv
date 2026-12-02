@@ -1,0 +1,7 @@
+Topic,Concept,Explanation,Keywords,Quiz_Question,Difficulty,Answer
+Artificial Intelligence,Functions,A function is a reusable block of code that performs a specific task.,function reusable def return,What is a function in Python?,Easy,A reusable block of code that performs a task.
+Python Programming,Lists,A list stores multiple items in a single variable and can be changed.,list items mutable append,What is a list in Python?,Easy,A mutable collection used to store multiple items.
+Machine Learning,Machine Learning,Machine learning enables computers to learn patterns from data and make predictions.,machine learning data model prediction,What is machine learning?,Easy,A method that allows computers to learn patterns from data.
+Artificial Intelligence,Neural Networks,A neural network is a computational model inspired by connected neurons. It contains layers of nodes that learn patterns through training.,neural network layers nodes neurons training,What are the basic units in a neural network commonly called?,Medium,Nodes or neurons
+Data Science,Data Cleaning,"Data cleaning identifies and handles missing, duplicate and incorrect data to improve data quality.",data cleaning missing duplicate pandas,Why is data cleaning important?,Easy,It improves data quality and reliability.
+Data Science,Data Visualization,"Data visualization represents data graphically using charts such as bar, line and pie charts.",visualization charts matplotlib graph,Name two common data visualization charts.,Easy,Bar chart and line chart.
